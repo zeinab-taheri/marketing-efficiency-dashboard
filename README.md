@@ -1,5 +1,7 @@
 # Marketing Efficiency Dashboard
 
+![Dashboard](images/dashboard_2023.png)
+
 Which advertising platforms pay for themselves? A 2022 vs 2023 comparison of ad spend, orders and revenue for an online retailer.
 
 ## Source note
